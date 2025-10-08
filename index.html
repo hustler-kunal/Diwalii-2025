@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Diwali 2025 🪔</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation"></div>
+    
+    <!-- Fireworks Container -->
+    <canvas id="fireworksCanvas"></canvas>
+    
+    <!-- Floating Diyas -->
+    <div class="floating-diyas-container"></div>
+    
+    <!-- Particles Container -->
+    <div class="particles-container"></div>
+    
+    <!-- Lanterns Container -->
+    <div class="lanterns-container"></div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Music Control -->
+        <div class="music-control">
+            <button id="musicToggle" class="music-btn">
+                <span class="music-icon">🎵</span>
+                <span class="music-text">Music</span>
+            </button>
+        </div>
+
+        <header class="header">
+            <div class="diya-icon">🪔</div>
+            <h1 class="main-title glow-text">
+                <span class="letter">H</span>
+                <span class="letter">a</span>
+                <span class="letter">p</span>
+                <span class="letter">p</span>
+                <span class="letter">y</span>
+                <span class="space"> </span>
+                <span class="letter">D</span>
+                <span class="letter">i</span>
+                <span class="letter">w</span>
+                <span class="letter">a</span>
+                <span class="letter">l</span>
+                <span class="letter">i</span>
+            </h1>
+            <div class="diya-icon">🪔</div>
+        </header>
+        
+        <!-- Confetti Button -->
+        <div class="confetti-trigger">
+            <button id="confettiBtn" class="special-btn">
+                🎊 Celebrate 🎊
+            </button>
+        </div>
+
+        <div class="wishes-card">
+            <div class="card-glow"></div>
+            
+            <!-- Decorative Icons at Top -->
+            <div class="top-icons">
+                <span class="top-icon star">✨</span>
+                <span class="top-icon heart">❤️</span>
+                <span class="top-icon star">⭐</span>
+            </div>
+            
+            <div class="wish-content">
+                <h2 class="card-main-title">May Your Diwali</h2>
+                
+                <p class="card-subtitle">
+                    Be filled with <span class="highlight-orange">joy</span>, 
+                    <span class="highlight-yellow">light</span>, and 
+                    <span class="highlight-purple">prosperity</span>
+                </p>
+                
+                <p class="card-description">
+                    May the divine light of Diwali spread into your life, bringing peace, prosperity, 
+                    happiness, and good health. Let the brightness of diyas illuminate your path to 
+                    success and may this festival of lights bring joy to your heart.
+                </p>
+                
+                <p class="card-closing">
+                    Wishing you a sparkling Diwali! ✨
+                </p>
+                
+                <!-- Decorative Buttons -->
+                <div class="decorative-buttons">
+                    <button class="deco-btn btn-light">🪔 Light</button>
+                    <button class="deco-btn btn-joy">✨ Joy</button>
+                    <button class="deco-btn btn-prosperity">💰 Prosperity</button>
+                </div>
+            </div>
+
+            <!-- Three Glowing Diyas at Bottom -->
+            <div class="card-diyas">
+                <div class="card-diya diya-pink">
+                    <div class="diya-glow"></div>
+                    <span class="diya-flame">🔥</span>
+                </div>
+                <div class="card-diya diya-purple">
+                    <div class="diya-glow"></div>
+                    <span class="diya-flame">🔥</span>
+                </div>
+                <div class="card-diya diya-pink">
+                    <div class="diya-glow"></div>
+                    <span class="diya-flame">🔥</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Crackers Section -->
+        <div class="crackers-section">
+            <h2 class="section-title">Light a Cracker! 🎆</h2>
+            <div class="crackers-grid">
+                <button class="cracker-btn" data-type="rocket">
+                    <span class="cracker-emoji">🚀</span>
+                    <span class="cracker-name">Rocket</span>
+                </button>
+                <button class="cracker-btn" data-type="sparkler">
+                    <span class="cracker-emoji">✨</span>
+                    <span class="cracker-name">Sparkler</span>
+                </button>
+                <button class="cracker-btn" data-type="fountain">
+                    <span class="cracker-emoji">⛲</span>
+                    <span class="cracker-name">Fountain</span>
+                </button>
+                <button class="cracker-btn" data-type="chakri">
+                    <span class="cracker-emoji">🌀</span>
+                    <span class="cracker-name">Chakri</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Diya Lighting Section -->
+        <div class="diya-section">
+            <h2 class="section-title">Light the Diyas 🪔</h2>
+            <div class="diyas-container">
+                <div class="diya" data-lit="false">
+                    <div class="diya-base">🪔</div>
+                    <div class="flame">🔥</div>
+                </div>
+                <div class="diya" data-lit="false">
+                    <div class="diya-base">🪔</div>
+                    <div class="flame">🔥</div>
+                </div>
+                <div class="diya" data-lit="false">
+                    <div class="diya-base">🪔</div>
+                    <div class="flame">🔥</div>
+                </div>
+                <div class="diya" data-lit="false">
+                    <div class="diya-base">🪔</div>
+                    <div class="flame">🔥</div>
+                </div>
+                <div class="diya" data-lit="false">
+                    <div class="diya-base">🪔</div>
+                    <div class="flame">🔥</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rangoli Section -->
+        <div class="rangoli-section">
+            <h2 class="section-title">Beautiful Rangoli 🌺</h2>
+            <div class="rangoli-design">
+                <div class="rangoli-circle circle-1"></div>
+                <div class="rangoli-circle circle-2"></div>
+                <div class="rangoli-circle circle-3"></div>
+                <div class="rangoli-petal petal-1"></div>
+                <div class="rangoli-petal petal-2"></div>
+                <div class="rangoli-petal petal-3"></div>
+                <div class="rangoli-petal petal-4"></div>
+                <div class="rangoli-center"></div>
+            </div>
+        </div>
+
+        <!-- Wish Generator Section -->
+        <div class="wish-generator-section">
+            <h2 class="section-title">Generate Your Wish 💌</h2>
+            <div class="wish-generator-card">
+                <input type="text" id="nameInput" class="name-input" placeholder="Enter Name">
+                <button id="generateWish" class="generate-btn">
+                    ✨ Generate Wish ✨
+                </button>
+                <div id="generatedWish" class="generated-wish"></div>
+                <button id="copyWish" class="copy-btn" style="display: none;">
+                    📋 Copy Wish
+                </button>
+            </div>
+        </div>
+
+        <!-- Gift Boxes Section -->
+        <div class="gifts-section">
+            <h2 class="section-title">Open Your Gift 🎁</h2>
+            <div class="gifts-container">
+                <div class="gift-box" data-opened="false">
+                    <div class="gift-lid">🎁</div>
+                    <div class="gift-content">🪔</div>
+                </div>
+                <div class="gift-box" data-opened="false">
+                    <div class="gift-lid">🎁</div>
+                    <div class="gift-content">🎆</div>
+                </div>
+                <div class="gift-box" data-opened="false">
+                    <div class="gift-lid">🎁</div>
+                    <div class="gift-content">🌟</div>
+                </div>
+                <div class="gift-box" data-opened="false">
+                    <div class="gift-lid">🎁</div>
+                    <div class="gift-content">💰</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo Frame Section -->
+        <div class="photo-frame-section">
+            <h2 class="section-title">Diwali Memories 📸</h2>
+            <div class="photo-frames">
+                <div class="photo-frame frame-1">
+                    <div class="frame-border">
+                        <div class="frame-content">
+                            <div class="frame-emoji">🪔</div>
+                            <p class="frame-text">Light</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-frame frame-2">
+                    <div class="frame-border">
+                        <div class="frame-content">
+                            <div class="frame-emoji">🎆</div>
+                            <p class="frame-text">Joy</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-frame frame-3">
+                    <div class="frame-border">
+                        <div class="frame-content">
+                            <div class="frame-emoji">🎊</div>
+                            <p class="frame-text">Celebration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>🎉 May this Diwali bring joy and prosperity to all 🎉</p>
+            <p class="year">2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
